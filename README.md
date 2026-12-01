@@ -1,2 +1,5 @@
-MY GRADE 9 GITHUB 
-ZODIAC CODE GITHUB - https://github.com/knguidangen-oss/GitHubDemo-KlydemarGuidangen/blob/master/zodiacBERYLLIUM%2CGUIDANGEN.py
+Git Best Practices
+• Commit often: Save small changes instead of one giant update.
+• Write clear messages: Explain what you changed so your partner knows what you did.
+• Use branches: Never work directly on the main branch.
+• Pull first: Always pull the latest updates before you start working.
